@@ -1,0 +1,15 @@
+div{
+   height: 100px;
+   width: 100px;
+    background-color:red;
+   animation-name: myAnimation;
+   animation-duration: 12s;
+   animation-delay: 3s;
+   animation-timing-function: 3s;
+   }
+   @keyframes myAnimation {
+    0%{background-color: yellow;}
+    25%{background-color: blue;}
+    50%{background-color: red;}
+    100%{background-color: greenyellow;}
+   }

@@ -1,0 +1,11 @@
+
+body{
+   background-color: rgb(243, 247, 19);
+}
+h1{
+    color: rgb(81, 130, 130);font-size: large;
+}
+p{
+    color: rgb(175, 48, 107);width: 150px;
+    background-color: rgb(210, 209, 214);
+}

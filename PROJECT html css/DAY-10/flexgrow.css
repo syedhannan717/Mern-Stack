@@ -1,0 +1,28 @@
+#container1{
+    height: 100px;
+    width: 200px;
+    border: solid black;
+    display: flex;
+    
+    
+
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   flex-grow: 1;
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+    flex-grow: 1;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+    flex-grow: 3;
+}
+}

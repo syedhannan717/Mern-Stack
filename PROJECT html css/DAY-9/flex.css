@@ -1,0 +1,36 @@
+div{
+    height: 250px;
+    width: 250px;
+    background-color: aquamarine; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    
+}
+
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+    
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+    
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+    
+}

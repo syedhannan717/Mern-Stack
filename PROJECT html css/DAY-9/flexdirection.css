@@ -1,0 +1,109 @@
+.container1{
+    height: 250px;
+    width: 250px;
+    background-color: aquamarine; 
+    display: flex;
+    flex-direction: row;
+
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+    
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+} 
+}
+
+.container2{
+    height: 250px;
+    width: 250px;
+    background-color: aquamarine; 
+    display: flex;
+    flex-direction: row-reverse;
+    
+
+
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+  
+    
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+    
+    display: flex;
+} 
+}
+.container3{
+    height: 250px;
+    width: 250px;
+    background-color: aquamarine; 
+    display: flex;
+    flex-direction: column;
+    
+
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+  
+    
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+} 
+}
+.container4{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine; 
+    display: flex;
+    flex-direction: column-reverse;
+
+
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+ 
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+} 
+}

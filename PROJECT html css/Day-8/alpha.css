@@ -1,0 +1,77 @@
+#div1{
+    height: 150px;
+    
+    background-color: rgba(25, 255, 255, 0.100);
+    width: 200px;
+    border: solid black;
+   
+}
+#boxshadow1{
+    height: 150px;
+    
+    background-color: greenyellow;
+    width: 200px;
+    border:solid black;
+    box-shadow: 2px 2px 50px blue ;
+    
+}
+#boxshadow2{
+    height: 150px;
+  
+    background-color: red;
+    width: 200px;
+    border:solid black;
+    box-shadow: 2px 2px 50px aqua;
+}
+#image{
+    height: 300px;
+    width: auto;
+    border: solid black;
+    background-size: 300px;
+    background-repeat: repeat;
+    background-position: 100px;
+    background-image: url("morning.webp");
+}
+#rotate{
+     height: 150px;
+    width: 200px;
+    background-color: aqua;
+    border:solid black;
+    transform: rotate(45deg);
+}
+#scale{
+     height: 150px;
+    width: 200px;
+    background-color: blue;
+    border:solid black;
+   transform: scale(0.5);
+}
+#skew{
+    height: 150px;
+    width: 200px;
+    background-color: burlywood;
+    border:solid black;
+    transform: skew(30deg);
+}
+#translate{
+     height: 150px;
+    width: 200px;
+    background-color: yellow;
+    border:solid black;
+    transform: translate(150px)
+}
+#transition {
+    height: 150px;
+    width: 150px;
+    background-color: blue;
+    border: solid black;
+    
+ 
+   }
+#transition :hover{
+    height: 150px;
+    width: auto;
+    background-color: grey;
+    margin: auto;
+    
+}

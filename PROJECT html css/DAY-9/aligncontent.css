@@ -1,0 +1,241 @@
+#container1{
+    height: 100px;
+    width: 150px;
+    border: solid black;
+    display: flex;
+    align-content: flex-start;
+    flex-wrap: wrap;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+}
+#div5{
+    height: 20px;
+    width: auto;
+    background-color: orange;
+}
+#div6{
+    height: 20px;
+    width: auto;
+    background-color: gray;
+}
+}
+#container2{
+    height: 100px;
+    width: 150px;
+    border: solid black;
+    display: flex;
+    align-content: flex-end;
+    flex-wrap: wrap;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+}
+#div5{
+    height: 20px;
+    width: auto;
+    background-color: orange;
+}
+#div6{
+    height: 20px;
+    width: auto;
+    background-color: gray;
+}
+}
+#container3{
+    height: 100px;
+    width: 150px;
+    border: solid black;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+}
+#div5{
+    height: 20px;
+    width: auto;
+    background-color: orange;
+}
+#div6{
+    height: 20px;
+    width: auto;
+    background-color: gray;
+}
+}
+#container4{
+    height: 100px;
+    width: 150px;
+    border: solid black;
+    display: flex;
+    align-content: space-between;
+    flex-wrap: wrap;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+}
+#div5{
+    height: 20px;
+    width: auto;
+    background-color: orange;
+}
+#div6{
+    height: 20px;
+    width: auto;
+    background-color: gray;
+}
+}
+#container5{
+    height: 100px;
+    width: 150px;
+    border: solid black;
+    display: flex;
+    align-content: space-around;
+    flex-wrap: wrap;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+}
+#div5{
+    height: 20px;
+    width: auto;
+    background-color: orange;
+}
+#div6{
+    height: 20px;
+    width: auto;
+    background-color: gray;
+}
+}
+#container6{
+    height: 100px;
+    width: 150px;
+    border: solid black;
+    display: flex;
+    align-content: space-evenly;
+    flex-wrap: wrap;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+#div4{
+    height: 20px;
+    width: auto;
+    background-color: yellow;
+}
+#div5{
+    height: 20px;
+    width: auto;
+    background-color: orange;
+}
+#div6{
+    height: 20px;
+    width: auto;
+    background-color: gray;
+}
+}

@@ -1,0 +1,144 @@
+#container1{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    display: flex;
+    justify-content: flex-start;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+}
+#container2{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    display: flex;
+    justify-content: flex-end;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+}
+#container3{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    display: flex;
+    justify-content: center;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+}
+#container4{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    display: flex;
+    justify-content: space-between;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+}
+#container5{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    display: flex;
+    justify-content: space-around;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+}
+#container6{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    display: flex;
+    justify-content: space-evenly;
+#div1{
+    height: 20px;
+    width: auto;
+    background-color: red;
+   
+}
+#div2{
+    height: 20px;
+    width: auto;
+    background-color: blue;
+   
+}
+#div3{
+    height: 20px;
+    width: auto;
+    background-color: green;
+}
+}

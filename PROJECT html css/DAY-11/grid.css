@@ -1,0 +1,45 @@
+#container1{
+    height: auto;
+    width: auto;
+    background-color: aqua;
+    display: grid;
+    grid-template-rows: 100px 100px 100px;
+   grid-template-columns: 100px 100px 100px;
+  gap: 10px;
+
+
+#div1{
+    height: auto;
+    width: auto;
+    
+    
+  
+}
+#div2{
+    height: auto;
+    width: auto;
+    
+}
+#div3{
+    height: auto;
+    width: auto;
+    
+   
+}
+#div4{
+    height: auto;
+    width: auto;
+    
+    
+}
+#div5{
+    height: auto;
+    width: auto;
+   
+}
+#div6{
+    height: auto;
+    width: auto;
+    
+}
+}

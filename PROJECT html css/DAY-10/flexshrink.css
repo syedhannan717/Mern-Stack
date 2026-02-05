@@ -1,0 +1,30 @@
+#container1{
+    height: 100px;
+    width: 300px;
+    border: solid black;
+    display: flex;
+    
+
+
+#div1{
+    height: 20px;
+    width: 100px;
+    background-color: red;
+    flex-shrink: 0,2;
+   
+}
+#div2{
+    height: 20px;
+    width: 100px;
+    background-color: aqua;
+    flex-shrink: 0.5;
+   
+}
+#div3{
+    height: 20px;
+    width: 100px;
+    background-color: yellow;
+    flex-shrink: 0.1;
+    
+}
+}
